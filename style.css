@@ -50,16 +50,17 @@ nav a:hover {
   opacity: 0.9;
 }
 
-.hero-content button {
+.hero-content button, .card button{
   padding: 10px;
   background-color: #0f172a;
   color: white;
   border: none;
+  margin-top: 2vw;
   border-radius: 5px;
   cursor: pointer;
 }
 
-.hero-content button:hover {
+.hero-content button:hover,.card button:hover {
   background-color: #2a4379;
 }
 
